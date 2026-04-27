@@ -19,7 +19,7 @@ Aplikasi ini menerima data kesehatan pasien (seperti kadar glukosa, BMI, usia, d
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/username/diabetes-prediction-api.git
+git clone https://github.com/SherenSalsabilF/Prediksi-Diabetes
 cd diabetes-prediction-api
 ```
 
